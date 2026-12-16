@@ -1,0 +1,1112 @@
+{
+  "췌이현": {
+    "job": "팔라딘",
+    "level": 114,
+    "battlePower": "43133810932753696",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": -18,
+        "sameJob_skillPct": 8
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": -58,
+        "sameJob_skillPct": 4
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 5,
+        "sameJob_skillPct": 66
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": -36,
+        "sameJob_skillPct": 6
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": -16,
+        "sameJob_skillPct": 20
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": -83,
+        "sameJob_skillPct": 0
+      }
+    }
+  },
+  "물범와레": {
+    "job": "비숍",
+    "level": 117,
+    "battlePower": "19376682888201304",
+    "contents": {
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": -6,
+        "sameJob_skillPct": 41
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 27,
+        "sameJob_skillPct": 99
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 56,
+        "sameJob_skillPct": 98
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 73,
+        "sameJob_skillPct": 99
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 160,
+        "sameJob_skillPct": 99
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 44,
+        "sameJob_skillPct": 83
+      }
+    }
+  },
+  "강덕순": {
+    "job": "비숍",
+    "level": 115,
+    "battlePower": "15809154300661484",
+    "contents": {
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 8,
+        "sameJob_skillPct": 61
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 14,
+        "sameJob_skillPct": 93
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 44,
+        "sameJob_skillPct": 82
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": -4,
+        "sameJob_skillPct": 43
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 52,
+        "sameJob_skillPct": 86
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 71,
+        "sameJob_skillPct": 97
+      }
+    }
+  },
+  "쉐넌": {
+    "job": "팔라딘",
+    "level": 115,
+    "battlePower": "12915517182733836",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 6,
+        "sameJob_skillPct": 68
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": -3,
+        "sameJob_skillPct": 53
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 19,
+        "sameJob_skillPct": 70
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": -22,
+        "sameJob_skillPct": 11
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": -18,
+        "sameJob_skillPct": 37
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": -16,
+        "sameJob_skillPct": 20
+      }
+    }
+  },
+  "티딸이": {
+    "job": "나이트로드",
+    "level": 114,
+    "battlePower": "10016457349661232",
+    "contents": {
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 46,
+        "sameJob_skillPct": 88
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 25,
+        "sameJob_skillPct": 88
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 27,
+        "sameJob_skillPct": 89
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 16,
+        "sameJob_skillPct": 93
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 35,
+        "sameJob_skillPct": 83
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": -18,
+        "sameJob_skillPct": 34
+      }
+    }
+  },
+  "트라멜": {
+    "job": "히어로",
+    "level": 114,
+    "battlePower": "9647089433701956",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 14,
+        "sameJob_skillPct": 85
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 117,
+        "sameJob_skillPct": 95
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 23,
+        "sameJob_skillPct": 83
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 16,
+        "sameJob_skillPct": 69
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": -3,
+        "sameJob_skillPct": 48
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 68,
+        "sameJob_skillPct": 94
+      }
+    }
+  },
+  "왕대장": {
+    "job": "바이퍼",
+    "level": 113,
+    "battlePower": "8411037027642931",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 3,
+        "sameJob_skillPct": 57
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": -11,
+        "sameJob_skillPct": 45
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 17,
+        "sameJob_skillPct": 81
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": -10,
+        "sameJob_skillPct": 41
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 4,
+        "sameJob_skillPct": 52
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 35,
+        "sameJob_skillPct": 80
+      }
+    }
+  },
+  "듀둠": {
+    "job": "아크메이지(썬,콜)",
+    "level": 114,
+    "battlePower": "8216756250073071",
+    "contents": {
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 32,
+        "sameJob_skillPct": 83
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 192,
+        "sameJob_skillPct": 100
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 34,
+        "sameJob_skillPct": 86
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 49,
+        "sameJob_skillPct": 99
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 174,
+        "sameJob_skillPct": 100
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 25,
+        "sameJob_skillPct": 99
+      }
+    }
+  },
+  "마레카": {
+    "job": "비숍",
+    "level": 114,
+    "battlePower": "6802997748294746",
+    "contents": {
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 15,
+        "sameJob_skillPct": 69
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 25,
+        "sameJob_skillPct": 78
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 2,
+        "sameJob_skillPct": 57
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 25,
+        "sameJob_skillPct": 98
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": -22,
+        "sameJob_skillPct": 35
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 58,
+        "sameJob_skillPct": 88
+      }
+    }
+  },
+  "정마늠": {
+    "job": "팔라딘",
+    "level": 113,
+    "battlePower": "5552701278841959",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 21,
+        "sameJob_skillPct": 95
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 85,
+        "sameJob_skillPct": 97
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 7,
+        "sameJob_skillPct": 65
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 63,
+        "sameJob_skillPct": 94
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": -29,
+        "sameJob_skillPct": 19
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 62,
+        "sameJob_skillPct": 90
+      }
+    }
+  },
+  "타락파워여우": {
+    "job": "바이퍼",
+    "level": 114,
+    "battlePower": "4056251421996142",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 11,
+        "sameJob_skillPct": 84
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 37,
+        "sameJob_skillPct": 87
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 79,
+        "sameJob_skillPct": 96
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 137,
+        "sameJob_skillPct": 99
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 5,
+        "sameJob_skillPct": 57
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 32,
+        "sameJob_skillPct": 92
+      }
+    }
+  },
+  "미녀누님": {
+    "job": "히어로",
+    "level": 112,
+    "battlePower": "2119327650772438",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 24,
+        "sameJob_skillPct": 97
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 67,
+        "sameJob_skillPct": 98
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 13,
+        "sameJob_skillPct": 65
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 35,
+        "sameJob_skillPct": 91
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 190,
+        "sameJob_skillPct": 98
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 87,
+        "sameJob_skillPct": 97
+      }
+    }
+  },
+  "남자의청춘": {
+    "job": "히어로",
+    "level": 112,
+    "battlePower": "1992504266664280",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 15,
+        "sameJob_skillPct": 91
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 84,
+        "sameJob_skillPct": 93
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 30,
+        "sameJob_skillPct": 80
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 2,
+        "sameJob_skillPct": 60
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 80,
+        "sameJob_skillPct": 95
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 65,
+        "sameJob_skillPct": 93
+      }
+    }
+  },
+  "마녀노노": {
+    "job": "비숍",
+    "level": 111,
+    "battlePower": "1112851899901567",
+    "contents": {
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 146,
+        "sameJob_skillPct": 98
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 81,
+        "sameJob_skillPct": 99
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 33,
+        "sameJob_skillPct": 99
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 32,
+        "sameJob_skillPct": 88
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 51,
+        "sameJob_skillPct": 95
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 125,
+        "sameJob_skillPct": 98
+      }
+    }
+  },
+  "교권보호": {
+    "job": "바이퍼",
+    "level": 110,
+    "battlePower": "982332239830663",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 22,
+        "sameJob_skillPct": 92
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 3,
+        "sameJob_skillPct": 61
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 54,
+        "sameJob_skillPct": 91
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 38,
+        "sameJob_skillPct": 80
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 73,
+        "sameJob_skillPct": 98
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": -1,
+        "sameJob_skillPct": 53
+      }
+    }
+  },
+  "꽉물기": {
+    "job": "나이트로드",
+    "level": 111,
+    "battlePower": "851262134442740",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 35,
+        "sameJob_skillPct": 99
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 110,
+        "sameJob_skillPct": 99
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 20,
+        "sameJob_skillPct": 82
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 74,
+        "sameJob_skillPct": 97
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 2,
+        "sameJob_skillPct": 57
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 257,
+        "sameJob_skillPct": 100
+      }
+    }
+  },
+  "영이룽": {
+    "job": "비숍",
+    "level": 110,
+    "battlePower": "833508174416467",
+    "contents": {
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 73,
+        "sameJob_skillPct": 97
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 8,
+        "sameJob_skillPct": 66
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 82,
+        "sameJob_skillPct": 92
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": -4,
+        "sameJob_skillPct": 52
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 42,
+        "sameJob_skillPct": 84
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 30,
+        "sameJob_skillPct": 95
+      }
+    }
+  },
+  "타락파워악동": {
+    "job": "다크나이트",
+    "level": 110,
+    "battlePower": "733052333855232",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 29,
+        "sameJob_skillPct": 97
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 18,
+        "sameJob_skillPct": 82
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 25,
+        "sameJob_skillPct": 79
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 36,
+        "sameJob_skillPct": 88
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 87,
+        "sameJob_skillPct": 94
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 46,
+        "sameJob_skillPct": 93
+      }
+    }
+  },
+  "느기": {
+    "job": "비숍",
+    "level": 109,
+    "battlePower": "720762597874236",
+    "contents": {
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 75,
+        "sameJob_skillPct": 97
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 34,
+        "sameJob_skillPct": 97
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": -15,
+        "sameJob_skillPct": 37
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 31,
+        "sameJob_skillPct": 80
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 126,
+        "sameJob_skillPct": 96
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": null,
+        "sameJob_skillPct": null
+      }
+    }
+  },
+  "따묭": {
+    "job": "보우마스터",
+    "level": 111,
+    "battlePower": "577538140217133",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 38,
+        "sameJob_skillPct": 99
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 52,
+        "sameJob_skillPct": 99
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 6,
+        "sameJob_skillPct": 62
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 109,
+        "sameJob_skillPct": 100
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 281,
+        "sameJob_skillPct": 100
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 123,
+        "sameJob_skillPct": 100
+      }
+    }
+  },
+  "툐리하니": {
+    "job": "나이트워커",
+    "level": 109,
+    "battlePower": "369977259914052",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 1,
+        "sameJob_skillPct": 56
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": -8,
+        "sameJob_skillPct": 48
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 8,
+        "sameJob_skillPct": 63
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 12,
+        "sameJob_skillPct": 48
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": -1,
+        "sameJob_skillPct": 59
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 1,
+        "sameJob_skillPct": 66
+      }
+    }
+  },
+  "채츄": {
+    "job": "비숍",
+    "level": 109,
+    "battlePower": "355365363252206",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 28,
+        "sameJob_skillPct": 95
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": -12,
+        "sameJob_skillPct": 35
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 39,
+        "sameJob_skillPct": 94
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 103,
+        "sameJob_skillPct": 98
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 21,
+        "sameJob_skillPct": 71
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 74,
+        "sameJob_skillPct": 91
+      }
+    }
+  },
+  "재현임": {
+    "job": "캡틴",
+    "level": 107,
+    "battlePower": "259233323892312",
+    "contents": {
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 4,
+        "sameJob_skillPct": 62
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 13,
+        "sameJob_skillPct": 65
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 15,
+        "sameJob_skillPct": 74
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 10,
+        "sameJob_skillPct": 75
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": -23,
+        "sameJob_skillPct": 21
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 8,
+        "sameJob_skillPct": 66
+      }
+    }
+  },
+  "정다이": {
+    "job": "비숍",
+    "level": 107,
+    "battlePower": "139843859895130",
+    "contents": {
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 68,
+        "sameJob_skillPct": 96
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 20,
+        "sameJob_skillPct": 92
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": -31,
+        "sameJob_skillPct": 4
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 40,
+        "sameJob_skillPct": 83
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 7,
+        "sameJob_skillPct": 59
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": -22,
+        "sameJob_skillPct": 37
+      }
+    }
+  },
+  "꿀벌너구리": {
+    "job": "보우마스터",
+    "level": 108,
+    "battlePower": "135851056452239",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 6,
+        "sameJob_skillPct": 63
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": -9,
+        "sameJob_skillPct": 35
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 127,
+        "sameJob_skillPct": 97
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 19,
+        "sameJob_skillPct": 75
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 65,
+        "sameJob_skillPct": 95
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 10,
+        "sameJob_skillPct": 68
+      }
+    }
+  },
+  "죽음의근손실": {
+    "job": "비숍",
+    "level": 106,
+    "battlePower": "128971988389169",
+    "contents": {
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 69,
+        "sameJob_skillPct": 95
+      },
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 35,
+        "sameJob_skillPct": 98
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 12,
+        "sameJob_skillPct": 77
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 121,
+        "sameJob_skillPct": 96
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": -29,
+        "sameJob_skillPct": 11
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 74,
+        "sameJob_skillPct": 95
+      }
+    }
+  },
+  "갓라니": {
+    "job": "나이트로드",
+    "level": 108,
+    "battlePower": "97118916339207",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 42,
+        "sameJob_skillPct": 99
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 81,
+        "sameJob_skillPct": 99
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 59,
+        "sameJob_skillPct": 98
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 95,
+        "sameJob_skillPct": 100
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 196,
+        "sameJob_skillPct": 100
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 461,
+        "sameJob_skillPct": 100
+      }
+    }
+  },
+  "쿠로나롱": {
+    "job": "아크메이지(썬,콜)",
+    "level": 105,
+    "battlePower": "59321605097673",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 25,
+        "sameJob_skillPct": 94
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 63,
+        "sameJob_skillPct": 99
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 72,
+        "sameJob_skillPct": 100
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": 54,
+        "sameJob_skillPct": 94
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 68,
+        "sameJob_skillPct": 97
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 204,
+        "sameJob_skillPct": 99
+      }
+    }
+  },
+  "월묭3": {
+    "job": "다크나이트",
+    "level": 102,
+    "battlePower": "15512875077328",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 41,
+        "sameJob_skillPct": 98
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": -10,
+        "sameJob_skillPct": 36
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 71,
+        "sameJob_skillPct": 98
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 70,
+        "sameJob_skillPct": 96
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 81,
+        "sameJob_skillPct": 97
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 152,
+        "sameJob_skillPct": 97
+      }
+    }
+  },
+  "미남투자": {
+    "job": "아크메이지(썬,콜)",
+    "level": 100,
+    "battlePower": "2850085195618",
+    "contents": {
+      "inferno_wolf": {
+        "label": "불꽃늑대",
+        "sameJob_pct": 41,
+        "sameJob_skillPct": 100
+      },
+      "guild_training_user": {
+        "label": "수련장",
+        "sameJob_pct": 34,
+        "sameJob_skillPct": 85
+      },
+      "guild_versus_user": {
+        "label": "보스대전",
+        "sameJob_pct": -85,
+        "sameJob_skillPct": 2
+      },
+      "guild_league_user": {
+        "label": "대항전",
+        "sameJob_pct": 110,
+        "sameJob_skillPct": 99
+      },
+      "world_boss": {
+        "label": "월드보스",
+        "sameJob_pct": 246,
+        "sameJob_skillPct": 99
+      },
+      "guild_boss_user": {
+        "label": "토벌전",
+        "sameJob_pct": 138,
+        "sameJob_skillPct": 100
+      }
+    }
+  }
+}
